@@ -1,0 +1,16 @@
+department_topic,sentiment,reviews
+Breakfast,Negative,9
+Breakfast,Neutral,13
+Breakfast,Positive,24
+Housekeeping,Negative,9
+Housekeeping,Neutral,10
+Housekeeping,Positive,34
+Location,Negative,8
+Location,Neutral,15
+Location,Positive,21
+Reception,Negative,7
+Reception,Neutral,12
+Reception,Positive,25
+Room Comfort,Negative,10
+Room Comfort,Neutral,13
+Room Comfort,Positive,30

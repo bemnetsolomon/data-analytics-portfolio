@@ -1,0 +1,241 @@
+review_id,review_date,source,department_topic,rating,sentiment,review_text,review_length
+RV0001,2025-01-16,Google,Reception,4,Positive,excellent service and nice view,5
+RV0002,2025-01-15,Expedia,Room Comfort,3,Neutral,room was simple but acceptable,5
+RV0003,2025-03-22,Tripadvisor,Reception,2,Negative,housekeeping came late,3
+RV0004,2025-04-14,Tripadvisor,Housekeeping,4,Positive,quiet room and polite housekeeping,5
+RV0005,2025-03-30,Expedia,Breakfast,2,Negative,housekeeping came late,3
+RV0006,2025-05-18,Expedia,Room Comfort,1,Negative,room was not ready and noisy,6
+RV0007,2025-05-19,Tripadvisor,Reception,3,Neutral,room was simple but acceptable,5
+RV0008,2025-03-29,Tripadvisor,Housekeeping,5,Positive,clean bathroom and fast check in,6
+RV0009,2025-03-19,Booking.com,Housekeeping,2,Negative,bathroom could be cleaner,4
+RV0010,2025-03-08,Expedia,Location,4,Positive,comfortable bed and helpful reception,5
+RV0011,2025-03-18,Tripadvisor,Housekeeping,3,Neutral,breakfast was normal,3
+RV0012,2025-03-18,Google,Reception,1,Negative,slow check in and unfriendly service,6
+RV0013,2025-05-14,Tripadvisor,Room Comfort,3,Neutral,breakfast was normal,3
+RV0014,2025-04-27,Booking.com,Housekeeping,4,Positive,comfortable bed and helpful reception,5
+RV0015,2025-01-24,Google,Housekeeping,5,Positive,friendly staff and clean room,5
+RV0016,2025-01-20,Google,Reception,4,Positive,excellent service and nice view,5
+RV0017,2025-05-30,Tripadvisor,Room Comfort,5,Positive,comfortable bed and helpful reception,5
+RV0018,2025-04-17,Expedia,Breakfast,2,Negative,housekeeping came late,3
+RV0019,2025-06-30,Booking.com,Housekeeping,5,Positive,great breakfast and good location,5
+RV0020,2025-02-10,Google,Room Comfort,4,Positive,quiet room and polite housekeeping,5
+RV0021,2025-01-31,Tripadvisor,Location,5,Positive,friendly staff and clean room,5
+RV0022,2025-04-06,Tripadvisor,Breakfast,4,Positive,friendly staff and clean room,5
+RV0023,2025-02-06,Tripadvisor,Location,5,Positive,friendly staff and clean room,5
+RV0024,2025-02-25,Booking.com,Room Comfort,5,Positive,comfortable bed and helpful reception,5
+RV0025,2025-03-31,Booking.com,Room Comfort,4,Positive,clean bathroom and fast check in,6
+RV0026,2025-04-26,Google,Location,5,Positive,clean bathroom and fast check in,6
+RV0027,2025-05-10,Tripadvisor,Room Comfort,4,Positive,great breakfast and good location,5
+RV0028,2025-01-23,Expedia,Room Comfort,3,Neutral,service was average,3
+RV0029,2025-01-12,Expedia,Reception,2,Negative,air conditioning did not work,5
+RV0030,2025-05-27,Expedia,Room Comfort,3,Neutral,hotel was okay for one night,6
+RV0031,2025-06-08,Tripadvisor,Breakfast,4,Positive,great breakfast and good location,5
+RV0032,2025-01-05,Google,Location,5,Positive,clean bathroom and fast check in,6
+RV0033,2025-02-22,Google,Room Comfort,4,Positive,comfortable bed and helpful reception,5
+RV0034,2025-05-17,Booking.com,Room Comfort,2,Negative,room was not ready and noisy,6
+RV0035,2025-04-22,Tripadvisor,Reception,4,Positive,comfortable bed and helpful reception,5
+RV0036,2025-03-07,Booking.com,Reception,2,Negative,breakfast was expensive,3
+RV0037,2025-02-06,Google,Housekeeping,4,Positive,comfortable bed and helpful reception,5
+RV0038,2025-06-23,Booking.com,Reception,5,Positive,excellent service and nice view,5
+RV0039,2025-01-15,Booking.com,Housekeeping,1,Negative,room was not ready and noisy,6
+RV0040,2025-03-08,Tripadvisor,Reception,5,Positive,comfortable bed and helpful reception,5
+RV0041,2025-03-03,Expedia,Location,1,Negative,bathroom could be cleaner,4
+RV0042,2025-03-10,Booking.com,Breakfast,3,Neutral,hotel was okay for one night,6
+RV0043,2025-01-08,Google,Reception,4,Positive,excellent service and nice view,5
+RV0044,2025-05-22,Expedia,Breakfast,1,Negative,slow check in and unfriendly service,6
+RV0045,2025-05-26,Google,Housekeeping,4,Positive,comfortable bed and helpful reception,5
+RV0046,2025-04-06,Expedia,Reception,1,Negative,bathroom could be cleaner,4
+RV0047,2025-04-26,Booking.com,Room Comfort,5,Positive,clean bathroom and fast check in,6
+RV0048,2025-02-12,Google,Housekeeping,5,Positive,quiet room and polite housekeeping,5
+RV0049,2025-03-06,Google,Housekeeping,2,Negative,air conditioning did not work,5
+RV0050,2025-05-11,Expedia,Location,1,Negative,air conditioning did not work,5
+RV0051,2025-01-23,Tripadvisor,Housekeeping,3,Neutral,service was average,3
+RV0052,2025-02-23,Expedia,Room Comfort,2,Negative,breakfast was expensive,3
+RV0053,2025-04-26,Tripadvisor,Location,2,Negative,housekeeping came late,3
+RV0054,2025-04-28,Tripadvisor,Housekeeping,2,Negative,bathroom could be cleaner,4
+RV0055,2025-05-02,Tripadvisor,Housekeeping,3,Neutral,room was simple but acceptable,5
+RV0056,2025-06-28,Google,Location,3,Neutral,room was simple but acceptable,5
+RV0057,2025-01-08,Expedia,Room Comfort,4,Positive,clean bathroom and fast check in,6
+RV0058,2025-04-02,Expedia,Room Comfort,5,Positive,clean bathroom and fast check in,6
+RV0059,2025-04-29,Expedia,Housekeeping,3,Neutral,hotel was okay for one night,6
+RV0060,2025-01-06,Tripadvisor,Location,4,Positive,quiet room and polite housekeeping,5
+RV0061,2025-06-07,Tripadvisor,Room Comfort,3,Neutral,hotel was okay for one night,6
+RV0062,2025-01-10,Tripadvisor,Room Comfort,5,Positive,comfortable bed and helpful reception,5
+RV0063,2025-02-20,Tripadvisor,Breakfast,3,Neutral,hotel was okay for one night,6
+RV0064,2025-05-22,Expedia,Housekeeping,5,Positive,great breakfast and good location,5
+RV0065,2025-05-31,Booking.com,Room Comfort,4,Positive,friendly staff and clean room,5
+RV0066,2025-03-12,Booking.com,Room Comfort,4,Positive,clean bathroom and fast check in,6
+RV0067,2025-05-24,Booking.com,Room Comfort,5,Positive,quiet room and polite housekeeping,5
+RV0068,2025-04-21,Expedia,Housekeeping,4,Positive,comfortable bed and helpful reception,5
+RV0069,2025-04-03,Expedia,Reception,3,Neutral,breakfast was normal,3
+RV0070,2025-05-17,Google,Location,5,Positive,excellent service and nice view,5
+RV0071,2025-05-27,Expedia,Reception,5,Positive,friendly staff and clean room,5
+RV0072,2025-03-05,Google,Location,5,Positive,friendly staff and clean room,5
+RV0073,2025-05-03,Booking.com,Housekeeping,4,Positive,friendly staff and clean room,5
+RV0074,2025-03-05,Expedia,Room Comfort,3,Neutral,service was average,3
+RV0075,2025-05-14,Google,Breakfast,1,Negative,slow check in and unfriendly service,6
+RV0076,2025-06-10,Booking.com,Location,3,Neutral,hotel was okay for one night,6
+RV0077,2025-04-07,Expedia,Breakfast,4,Positive,friendly staff and clean room,5
+RV0078,2025-04-24,Tripadvisor,Location,3,Neutral,hotel was okay for one night,6
+RV0079,2025-06-23,Google,Reception,3,Neutral,hotel was okay for one night,6
+RV0080,2025-01-25,Google,Breakfast,5,Positive,excellent service and nice view,5
+RV0081,2025-04-09,Expedia,Housekeeping,3,Neutral,breakfast was normal,3
+RV0082,2025-06-16,Expedia,Room Comfort,1,Negative,slow check in and unfriendly service,6
+RV0083,2025-01-27,Google,Reception,4,Positive,friendly staff and clean room,5
+RV0084,2025-02-02,Google,Breakfast,4,Positive,clean bathroom and fast check in,6
+RV0085,2025-03-04,Tripadvisor,Reception,5,Positive,great breakfast and good location,5
+RV0086,2025-04-22,Booking.com,Room Comfort,5,Positive,clean bathroom and fast check in,6
+RV0087,2025-05-01,Tripadvisor,Reception,1,Negative,bathroom could be cleaner,4
+RV0088,2025-05-31,Tripadvisor,Breakfast,4,Positive,clean bathroom and fast check in,6
+RV0089,2025-03-30,Booking.com,Housekeeping,4,Positive,excellent service and nice view,5
+RV0090,2025-03-29,Booking.com,Location,3,Neutral,hotel was okay for one night,6
+RV0091,2025-06-27,Booking.com,Room Comfort,3,Neutral,room was simple but acceptable,5
+RV0092,2025-03-18,Tripadvisor,Location,5,Positive,clean bathroom and fast check in,6
+RV0093,2025-02-26,Expedia,Reception,4,Positive,excellent service and nice view,5
+RV0094,2025-02-24,Google,Breakfast,3,Neutral,room was simple but acceptable,5
+RV0095,2025-02-22,Booking.com,Breakfast,3,Neutral,breakfast was normal,3
+RV0096,2025-01-19,Expedia,Housekeeping,2,Negative,room was not ready and noisy,6
+RV0097,2025-02-19,Tripadvisor,Housekeeping,5,Positive,excellent service and nice view,5
+RV0098,2025-02-14,Tripadvisor,Housekeeping,4,Positive,comfortable bed and helpful reception,5
+RV0099,2025-03-04,Booking.com,Location,3,Neutral,room was simple but acceptable,5
+RV0100,2025-01-06,Booking.com,Housekeeping,5,Positive,friendly staff and clean room,5
+RV0101,2025-02-23,Booking.com,Reception,3,Neutral,service was average,3
+RV0102,2025-02-13,Tripadvisor,Reception,5,Positive,quiet room and polite housekeeping,5
+RV0103,2025-02-18,Expedia,Location,4,Positive,great breakfast and good location,5
+RV0104,2025-04-20,Booking.com,Breakfast,3,Neutral,room was simple but acceptable,5
+RV0105,2025-03-17,Booking.com,Location,3,Neutral,room was simple but acceptable,5
+RV0106,2025-05-11,Booking.com,Reception,5,Positive,great breakfast and good location,5
+RV0107,2025-06-07,Expedia,Housekeeping,5,Positive,quiet room and polite housekeeping,5
+RV0108,2025-05-13,Google,Housekeeping,5,Positive,excellent service and nice view,5
+RV0109,2025-05-02,Expedia,Housekeeping,3,Neutral,breakfast was normal,3
+RV0110,2025-02-26,Tripadvisor,Breakfast,3,Neutral,location was good but room was small,7
+RV0111,2025-04-19,Booking.com,Reception,4,Positive,comfortable bed and helpful reception,5
+RV0112,2025-05-21,Expedia,Breakfast,2,Negative,slow check in and unfriendly service,6
+RV0113,2025-04-01,Google,Housekeeping,5,Positive,clean bathroom and fast check in,6
+RV0114,2025-04-26,Booking.com,Breakfast,5,Positive,excellent service and nice view,5
+RV0115,2025-03-11,Expedia,Reception,5,Positive,comfortable bed and helpful reception,5
+RV0116,2025-01-20,Expedia,Housekeeping,5,Positive,quiet room and polite housekeeping,5
+RV0117,2025-02-28,Tripadvisor,Location,4,Positive,comfortable bed and helpful reception,5
+RV0118,2025-02-20,Google,Housekeeping,4,Positive,comfortable bed and helpful reception,5
+RV0119,2025-06-30,Tripadvisor,Reception,3,Neutral,location was good but room was small,7
+RV0120,2025-03-18,Booking.com,Location,3,Neutral,hotel was okay for one night,6
+RV0121,2025-05-29,Tripadvisor,Room Comfort,3,Neutral,breakfast was normal,3
+RV0122,2025-02-28,Google,Breakfast,4,Positive,excellent service and nice view,5
+RV0123,2025-05-31,Booking.com,Room Comfort,4,Positive,clean bathroom and fast check in,6
+RV0124,2025-02-18,Expedia,Room Comfort,4,Positive,comfortable bed and helpful reception,5
+RV0125,2025-04-26,Expedia,Room Comfort,3,Neutral,breakfast was normal,3
+RV0126,2025-01-03,Google,Reception,4,Positive,comfortable bed and helpful reception,5
+RV0127,2025-04-18,Expedia,Room Comfort,2,Negative,bathroom could be cleaner,4
+RV0128,2025-05-31,Expedia,Room Comfort,5,Positive,comfortable bed and helpful reception,5
+RV0129,2025-03-26,Google,Breakfast,4,Positive,great breakfast and good location,5
+RV0130,2025-05-17,Expedia,Location,5,Positive,friendly staff and clean room,5
+RV0131,2025-03-19,Expedia,Housekeeping,5,Positive,quiet room and polite housekeeping,5
+RV0132,2025-06-26,Google,Housekeeping,3,Neutral,hotel was okay for one night,6
+RV0133,2025-02-22,Expedia,Housekeeping,5,Positive,comfortable bed and helpful reception,5
+RV0134,2025-04-05,Booking.com,Reception,5,Positive,friendly staff and clean room,5
+RV0135,2025-02-10,Google,Housekeeping,2,Negative,breakfast was expensive,3
+RV0136,2025-02-22,Google,Housekeeping,4,Positive,excellent service and nice view,5
+RV0137,2025-06-04,Booking.com,Location,5,Positive,great breakfast and good location,5
+RV0138,2025-02-21,Tripadvisor,Breakfast,5,Positive,comfortable bed and helpful reception,5
+RV0139,2025-03-05,Google,Location,5,Positive,clean bathroom and fast check in,6
+RV0140,2025-05-28,Tripadvisor,Location,2,Negative,breakfast was expensive,3
+RV0141,2025-06-29,Google,Room Comfort,5,Positive,comfortable bed and helpful reception,5
+RV0142,2025-03-05,Tripadvisor,Reception,1,Negative,breakfast was expensive,3
+RV0143,2025-06-18,Booking.com,Location,3,Neutral,breakfast was normal,3
+RV0144,2025-02-10,Booking.com,Room Comfort,4,Positive,great breakfast and good location,5
+RV0145,2025-02-25,Tripadvisor,Location,4,Positive,quiet room and polite housekeeping,5
+RV0146,2025-01-20,Expedia,Reception,3,Neutral,service was average,3
+RV0147,2025-02-12,Google,Breakfast,3,Neutral,breakfast was normal,3
+RV0148,2025-06-13,Tripadvisor,Housekeeping,4,Positive,friendly staff and clean room,5
+RV0149,2025-01-10,Expedia,Reception,3,Neutral,breakfast was normal,3
+RV0150,2025-06-21,Google,Reception,3,Neutral,service was average,3
+RV0151,2025-04-23,Expedia,Breakfast,4,Positive,quiet room and polite housekeeping,5
+RV0152,2025-01-05,Booking.com,Breakfast,4,Positive,great breakfast and good location,5
+RV0153,2025-01-20,Google,Housekeeping,5,Positive,great breakfast and good location,5
+RV0154,2025-02-25,Google,Room Comfort,5,Positive,great breakfast and good location,5
+RV0155,2025-01-13,Google,Location,5,Positive,quiet room and polite housekeeping,5
+RV0156,2025-01-02,Google,Reception,4,Positive,clean bathroom and fast check in,6
+RV0157,2025-03-03,Google,Room Comfort,3,Neutral,service was average,3
+RV0158,2025-02-19,Booking.com,Housekeeping,4,Positive,comfortable bed and helpful reception,5
+RV0159,2025-02-12,Google,Housekeeping,1,Negative,housekeeping came late,3
+RV0160,2025-05-24,Google,Reception,5,Positive,comfortable bed and helpful reception,5
+RV0161,2025-01-31,Booking.com,Breakfast,2,Negative,breakfast was expensive,3
+RV0162,2025-04-13,Booking.com,Housekeeping,4,Positive,friendly staff and clean room,5
+RV0163,2025-06-18,Tripadvisor,Housekeeping,4,Positive,friendly staff and clean room,5
+RV0164,2025-04-16,Tripadvisor,Breakfast,4,Positive,great breakfast and good location,5
+RV0165,2025-05-18,Tripadvisor,Room Comfort,4,Positive,quiet room and polite housekeeping,5
+RV0166,2025-06-28,Booking.com,Reception,5,Positive,quiet room and polite housekeeping,5
+RV0167,2025-02-14,Expedia,Room Comfort,1,Negative,slow check in and unfriendly service,6
+RV0168,2025-01-05,Tripadvisor,Location,3,Neutral,service was average,3
+RV0169,2025-05-31,Expedia,Reception,3,Neutral,room was simple but acceptable,5
+RV0170,2025-03-02,Google,Housekeeping,3,Neutral,service was average,3
+RV0171,2025-04-06,Expedia,Room Comfort,3,Neutral,location was good but room was small,7
+RV0172,2025-01-10,Expedia,Reception,4,Positive,quiet room and polite housekeeping,5
+RV0173,2025-02-04,Booking.com,Location,3,Neutral,service was average,3
+RV0174,2025-04-17,Tripadvisor,Reception,3,Neutral,room was simple but acceptable,5
+RV0175,2025-03-04,Tripadvisor,Room Comfort,5,Positive,comfortable bed and helpful reception,5
+RV0176,2025-06-28,Booking.com,Breakfast,1,Negative,housekeeping came late,3
+RV0177,2025-04-24,Booking.com,Breakfast,5,Positive,great breakfast and good location,5
+RV0178,2025-06-12,Google,Housekeeping,4,Positive,friendly staff and clean room,5
+RV0179,2025-05-21,Booking.com,Location,4,Positive,clean bathroom and fast check in,6
+RV0180,2025-02-12,Booking.com,Housekeeping,5,Positive,comfortable bed and helpful reception,5
+RV0181,2025-03-15,Booking.com,Housekeeping,4,Positive,comfortable bed and helpful reception,5
+RV0182,2025-04-03,Expedia,Location,5,Positive,friendly staff and clean room,5
+RV0183,2025-06-06,Expedia,Reception,5,Positive,clean bathroom and fast check in,6
+RV0184,2025-04-08,Expedia,Room Comfort,3,Neutral,hotel was okay for one night,6
+RV0185,2025-05-18,Expedia,Location,3,Neutral,room was simple but acceptable,5
+RV0186,2025-03-20,Booking.com,Breakfast,5,Positive,excellent service and nice view,5
+RV0187,2025-03-27,Expedia,Reception,5,Positive,friendly staff and clean room,5
+RV0188,2025-01-04,Booking.com,Room Comfort,4,Positive,friendly staff and clean room,5
+RV0189,2025-04-06,Tripadvisor,Breakfast,2,Negative,housekeeping came late,3
+RV0190,2025-01-10,Expedia,Breakfast,3,Neutral,breakfast was normal,3
+RV0191,2025-03-07,Google,Reception,4,Positive,excellent service and nice view,5
+RV0192,2025-01-15,Tripadvisor,Breakfast,5,Positive,quiet room and polite housekeeping,5
+RV0193,2025-01-09,Expedia,Location,3,Neutral,breakfast was normal,3
+RV0194,2025-06-04,Tripadvisor,Breakfast,3,Neutral,service was average,3
+RV0195,2025-05-29,Expedia,Location,4,Positive,clean bathroom and fast check in,6
+RV0196,2025-06-30,Booking.com,Housekeeping,3,Neutral,breakfast was normal,3
+RV0197,2025-04-20,Google,Breakfast,5,Positive,great breakfast and good location,5
+RV0198,2025-03-20,Tripadvisor,Room Comfort,5,Positive,clean bathroom and fast check in,6
+RV0199,2025-06-12,Expedia,Room Comfort,1,Negative,room was not ready and noisy,6
+RV0200,2025-04-12,Tripadvisor,Room Comfort,4,Positive,quiet room and polite housekeeping,5
+RV0201,2025-01-25,Tripadvisor,Housekeeping,5,Positive,friendly staff and clean room,5
+RV0202,2025-03-15,Google,Room Comfort,5,Positive,quiet room and polite housekeeping,5
+RV0203,2025-05-05,Expedia,Housekeeping,4,Positive,great breakfast and good location,5
+RV0204,2025-02-21,Booking.com,Breakfast,4,Positive,great breakfast and good location,5
+RV0205,2025-04-15,Google,Room Comfort,3,Neutral,service was average,3
+RV0206,2025-03-17,Expedia,Breakfast,3,Neutral,hotel was okay for one night,6
+RV0207,2025-05-30,Google,Reception,5,Positive,friendly staff and clean room,5
+RV0208,2025-01-16,Booking.com,Breakfast,3,Neutral,hotel was okay for one night,6
+RV0209,2025-02-24,Tripadvisor,Room Comfort,4,Positive,friendly staff and clean room,5
+RV0210,2025-05-02,Google,Reception,5,Positive,excellent service and nice view,5
+RV0211,2025-03-03,Tripadvisor,Breakfast,5,Positive,comfortable bed and helpful reception,5
+RV0212,2025-03-26,Tripadvisor,Room Comfort,4,Positive,comfortable bed and helpful reception,5
+RV0213,2025-02-05,Google,Housekeeping,2,Negative,housekeeping came late,3
+RV0214,2025-03-05,Google,Breakfast,2,Negative,housekeeping came late,3
+RV0215,2025-04-16,Tripadvisor,Reception,3,Neutral,room was simple but acceptable,5
+RV0216,2025-06-12,Booking.com,Housekeeping,3,Neutral,hotel was okay for one night,6
+RV0217,2025-04-24,Tripadvisor,Location,2,Negative,housekeeping came late,3
+RV0218,2025-04-20,Booking.com,Breakfast,4,Positive,comfortable bed and helpful reception,5
+RV0219,2025-04-09,Expedia,Location,1,Negative,housekeeping came late,3
+RV0220,2025-05-08,Tripadvisor,Breakfast,3,Neutral,location was good but room was small,7
+RV0221,2025-04-25,Google,Reception,3,Neutral,location was good but room was small,7
+RV0222,2025-02-13,Google,Breakfast,4,Positive,great breakfast and good location,5
+RV0223,2025-03-25,Google,Housekeeping,1,Negative,bathroom could be cleaner,4
+RV0224,2025-05-02,Expedia,Room Comfort,5,Positive,quiet room and polite housekeeping,5
+RV0225,2025-06-27,Google,Room Comfort,2,Negative,room was not ready and noisy,6
+RV0226,2025-03-29,Tripadvisor,Location,1,Negative,housekeeping came late,3
+RV0227,2025-04-22,Expedia,Location,3,Neutral,room was simple but acceptable,5
+RV0228,2025-01-23,Booking.com,Housekeeping,4,Positive,friendly staff and clean room,5
+RV0229,2025-04-05,Tripadvisor,Room Comfort,1,Negative,air conditioning did not work,5
+RV0230,2025-01-16,Booking.com,Location,1,Negative,slow check in and unfriendly service,6
+RV0231,2025-06-23,Booking.com,Room Comfort,2,Negative,slow check in and unfriendly service,6
+RV0232,2025-04-12,Booking.com,Breakfast,3,Neutral,hotel was okay for one night,6
+RV0233,2025-02-26,Google,Breakfast,4,Positive,comfortable bed and helpful reception,5
+RV0234,2025-06-20,Expedia,Room Comfort,5,Positive,great breakfast and good location,5
+RV0235,2025-06-30,Google,Breakfast,4,Positive,comfortable bed and helpful reception,5
+RV0236,2025-04-07,Expedia,Breakfast,5,Positive,quiet room and polite housekeeping,5
+RV0237,2025-02-27,Google,Location,4,Positive,quiet room and polite housekeeping,5
+RV0238,2025-03-18,Google,Location,3,Neutral,breakfast was normal,3
+RV0239,2025-06-23,Booking.com,Location,5,Positive,excellent service and nice view,5
+RV0240,2025-05-16,Expedia,Location,3,Neutral,hotel was okay for one night,6
